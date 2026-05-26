@@ -1,0 +1,43 @@
+{
+  "alumnos": [
+    {
+      "id": "1",
+      "nombre": "Ana",
+      "apellido": "Gomez",
+      "edad": 20,
+      "email": "ana@gmail.com",
+      "comision": "A",
+      "activo": true
+    },
+    {
+      "id": "2",
+      "nombre": "Juan",
+      "apellido": "Perez",
+      "edad": 22,
+      "email": "juan@gmail.com",
+      "comision": "B",
+      "activo": true
+    },
+    {
+        "id": "3",
+      "nombre": "Ivan",
+      "apellido": "Sosa",
+      "edad": 23,
+      "email": "ivanlihuel@gmail.com",
+      "comision": "A",
+      "activo": true
+      
+    },
+    {
+        "id": "4",
+      "nombre": "Lucia",
+      "apellido": "Martinez",
+      "edad": 21,
+      "email": "lucia@gmail.com",
+      "comision": "B",
+      "activo": true
+      
+    }
+],
+  "$schema": "./node_modules/json-server/schema.json"
+}

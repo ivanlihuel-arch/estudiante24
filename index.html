@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Alumnos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>CRUD de Alumnos</h1>
+
+        <form id="formAlumno">
+
+            <input type="hidden" id="id">
+
+            <input type="text" id="nombre" placeholder="Nombre">
+
+            <input type="text" id="apellido" placeholder="Apellido">
+
+            <input type="number" id="edad" placeholder="Edad">
+
+            <input type="email" id="email" placeholder="Email">
+
+            <input type="text" id="comision" placeholder="Comisión">
+
+            <label>
+                Activo
+                <input type="checkbox" id="activo">
+            </label>
+
+            <button type="submit">Guardar</button>
+
+        </form>
+
+        <p id="mensaje"></p>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Edad</th>
+                    <th>Email</th>
+                    <th>Comisión</th>
+                    <th>Activo</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaAlumnos"></tbody>
+
+        </table>
+
+    </div>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
